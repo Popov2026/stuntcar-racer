@@ -1,5 +1,19 @@
 # Stunt Car Racer — rétro-ingénierie et réplique PC paramétrable
 
+<p align="center">
+  <a href="https://popov2026.github.io/stuntcar-racer/docs/play/"><img src="docs/play/hero.jpg" alt="Stunt Car Racer" width="720"></a>
+</p>
+
+<h2 align="center">
+  <a href="https://popov2026.github.io/stuntcar-racer/docs/play/">▶ JOUER DANS LE NAVIGATEUR — PLAY IN YOUR BROWSER</a>
+</h2>
+
+<p align="center">
+  <a href="https://popov2026.github.io/stuntcar-racer/"><b>🏠 Page d'accueil / Website</b></a> &nbsp;·&nbsp;
+  <a href="https://popov2026.github.io/stuntcar-racer/docs/play/editor.html"><b>🛠 Éditeur de circuits / Circuit editor</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Popov2026/stuntcar-racer/releases"><b>⬇ Version Windows / Download</b></a>
+</p>
+
 *[English below](#english) — version anglaise plus bas.*
 
 Projet de décompilation de **Stunt Car Racer** (Geoff Crammond, Micro Style, 1989),

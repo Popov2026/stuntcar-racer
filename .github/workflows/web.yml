@@ -1,5 +1,5 @@
 # Stunt Car Racer : version navigateur (WebAssembly, Emscripten) compilée à partir de native/ et
-# déposée dans docs/play/ (site GitHub Pages : https://popov2026.github.io/stuntcar-racer/play/).
+# déposée dans docs/play/ (site GitHub Pages : https://popov2026.github.io/stuntcar-racer/docs/play/).
 name: Stunt Car Racer web
 
 on:
