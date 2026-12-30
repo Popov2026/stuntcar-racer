@@ -1,7 +1,8 @@
-## Stunt Car Racer v116
+## Stunt Car Racer v117
 
 **Français**
-- Nouveau en v116 : la version web dessine la 3D avec la carte graphique (WebGL2) en pleine HD 1920×1080 au lieu du processeur en 960×540 ; si la carte graphique ou le navigateur ne le permettent pas, le jeu revient tout seul au rendu sur le processeur.
+- Nouveau en v117 : ombres du soleil en temps réel calculées par la carte graphique (mode Ultra, Windows et web) : arbres, tribunes, poteaux, panneaux, voitures et piste projettent leur ombre, avec des bords adoucis (carte des ombres 4096×4096).
+- v116 : la version web dessine la 3D avec la carte graphique (WebGL2) en pleine HD 1920×1080 au lieu du processeur en 960×540 ; si la carte graphique ou le navigateur ne le permettent pas, le jeu revient tout seul au rendu sur le processeur.
 - v115 : graphismes Ultra : murs de pneus noirs et blancs à l'extérieur des virages, vols d'oiseaux qui traversent le ciel en battant des ailes.
 - v114 : graphismes Ultra : voiture adverse plus détaillée (aileron arrière bleu et noir sur montants chromés, bande bleue et pastille sur les flancs, pots d'échappement chromés).
 - v113 : graphismes Ultra : chaîne de montagnes enneigées au loin, collines en relief éclairé, joints entre les pièces de la piste et traces de gomme à l'intérieur des virages.
@@ -50,7 +51,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v116: the web version draws the 3D with the graphics card (WebGL2) in full HD 1920×1080 instead of the CPU at 960×540; if the graphics card or the browser can't, the game falls back to the CPU by itself.
+- New in v117: real-time sun shadows computed by the graphics card (Ultra mode, Windows and web): trees, grandstands, poles, signs, cars and the track cast shadows with soft edges (4096×4096 shadow map).
+- v116: the web version draws the 3D with the graphics card (WebGL2) in full HD 1920×1080 instead of the CPU at 960×540; if the graphics card or the browser can't, the game falls back to the CPU by itself.
 - v115: Ultra graphics: black and white tyre walls on the outside of bends, flocks of birds flapping across the sky.
 - v114: Ultra graphics: more detailed opponent car (blue and black rear wing on chrome struts, blue stripe and roundel on the sides, chrome exhaust pipes).
 - v113: Ultra graphics: snowy mountain range in the distance, hills with lit relief, joints between track pieces and rubber marks on the inside of bends.
