@@ -1,7 +1,8 @@
-## Stunt Car Racer v111
+## Stunt Car Racer v112
 
 **Français**
-- Nouveau en v111 : graphismes Ultra : panneaux de virage (fond bleu, chevrons blancs dans le sens du virage) à l'entrée de chaque virage, tribunes aux sièges colorés et bandes de couleur au dos et sur les flancs.
+- Nouveau en v112 : graphismes Ultra animés : tribunes plus grandes (12 rangs) avec « ola » du public, drapeaux qui flottent sur les toits, mâts d'éclairage scintillants, écrans géants animés, deux montgolfières qui tournent autour du circuit ; piste éclairée par le soleil selon sa pente (virages relevés en relief), asphalte plus clair, décor plus dense.
+- v111 : graphismes Ultra : panneaux de virage (fond bleu, chevrons blancs dans le sens du virage) à l'entrée de chaque virage, tribunes aux sièges colorés et bandes de couleur au dos et sur les flancs.
 - v110 : graphismes Ultra en option (menu F1, scr.ini ultra = 1, scr --ultra, bouton « Ultra » de la version navigateur) : herbe verte, route en asphalte, lignes blanches et bordures bleues et blanches dans les virages, collines et lointain voilés par une brume de distance (rendu processeur et carte graphique).
 - v109 : installer_service.bat et desinstaller_service.bat dans le zip du serveur relais : un double-clic installe ou retire le service Windows.
 - v108 : serveur relais en service Windows : touche S dans la fenêtre du serveur (ou scr_relay.exe --installer-service) pour l'installer ; il démarre alors tout seul avec Windows, sans fenêtre, sous un compte limité, redémarre s'il s'arrête sur une erreur et ouvre sa règle du pare-feu. Désinstallation : relancer scr_relay.exe et taper D, ou scr_relay.exe --desinstaller-service.
@@ -45,7 +46,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v111: Ultra graphics: corner boards (blue background, white chevrons in the direction of the bend) at the entry of every bend, grandstands with coloured seats and colour bands on their back and sides.
+- New in v112: animated Ultra graphics: bigger grandstands (12 rows) with a crowd wave, flags waving on the roofs, flickering floodlight towers, animated giant screens, two hot-air balloons circling the track; track lit by the sun according to its slope (banked bends stand out), lighter asphalt, denser scenery.
+- v111: Ultra graphics: corner boards (blue background, white chevrons in the direction of the bend) at the entry of every bend, grandstands with coloured seats and colour bands on their back and sides.
 - v110: optional Ultra graphics (F1 menu, scr.ini ultra = 1, scr --ultra, "Ultra" button of the browser version): green grass, asphalt road, white edge lines and blue and white kerbs in bends, hills and distance softened by a haze (CPU and graphics card renderers).
 - v109: installer_service.bat and desinstaller_service.bat in the relay server zip: a double-click installs or removes the Windows service.
 - v108: relay server as a Windows service: press S in the server window (or scr_relay.exe --install-service) to install it; it then starts by itself with Windows, without a window, under a limited account, restarts if it stops on an error and opens its firewall rule. Uninstall: start scr_relay.exe again and type D, or scr_relay.exe --uninstall-service.
