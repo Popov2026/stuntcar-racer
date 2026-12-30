@@ -1,7 +1,8 @@
-## Stunt Car Racer v109
+## Stunt Car Racer v110
 
 **Français**
-- Nouveau en v109 : installer_service.bat et desinstaller_service.bat dans le zip du serveur relais : un double-clic installe ou retire le service Windows.
+- Nouveau en v110 : graphismes Ultra en option (menu F1, scr.ini ultra = 1, scr --ultra, bouton « Ultra » de la version navigateur) : herbe verte, route en asphalte, lignes blanches et bordures bleues et blanches dans les virages, collines et lointain voilés par une brume de distance (rendu processeur et carte graphique).
+- v109 : installer_service.bat et desinstaller_service.bat dans le zip du serveur relais : un double-clic installe ou retire le service Windows.
 - v108 : serveur relais en service Windows : touche S dans la fenêtre du serveur (ou scr_relay.exe --installer-service) pour l'installer ; il démarre alors tout seul avec Windows, sans fenêtre, sous un compte limité, redémarre s'il s'arrête sur une erreur et ouvre sa règle du pare-feu. Désinstallation : relancer scr_relay.exe et taper D, ou scr_relay.exe --desinstaller-service.
 - v107 : courses à plusieurs sur les circuits personnels de l'organisateur : sa liste « Circuit » propose ses 8 circuits (« perso ») ; le serveur relais les envoie à tous les joueurs de la course et aux spectateurs, chaque jeu les vérifie. Personne d'autre n'a besoin du fichier. Serveur relais v107 nécessaire.
 - v106 : avec des circuits personnels chargés, les courses en ligne (premier joueur disponible, salles, courses à plusieurs) se font toujours sur les circuits d'origine (ou les vrais circuits TNT), communs à tous les joueurs. Éditeur de circuits : anglais, annuler / rétablir, nouveau circuit, refermer automatiquement.
@@ -43,7 +44,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v109: installer_service.bat and desinstaller_service.bat in the relay server zip: a double-click installs or removes the Windows service.
+- New in v110: optional Ultra graphics (F1 menu, scr.ini ultra = 1, scr --ultra, "Ultra" button of the browser version): green grass, asphalt road, white edge lines and blue and white kerbs in bends, hills and distance softened by a haze (CPU and graphics card renderers).
+- v109: installer_service.bat and desinstaller_service.bat in the relay server zip: a double-click installs or removes the Windows service.
 - v108: relay server as a Windows service: press S in the server window (or scr_relay.exe --install-service) to install it; it then starts by itself with Windows, without a window, under a limited account, restarts if it stops on an error and opens its firewall rule. Uninstall: start scr_relay.exe again and type D, or scr_relay.exe --uninstall-service.
 - v107: multi-car races on the organiser's custom circuits: their "Circuit" list offers their 8 circuits ("custom"); the relay server sends them to every player of the race and to the spectators, each game checks them. Nobody else needs the file. Relay server v107 needed.
 - v106: with custom circuits loaded, online races (first available player, rooms, multi-car races) always use the original circuits (or the real TNT circuits), common to all players. Circuit editor: English, undo / redo, new circuit, close automatically.
