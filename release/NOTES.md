@@ -1,7 +1,8 @@
-## Stunt Car Racer v115
+## Stunt Car Racer v116
 
 **Français**
-- Nouveau en v115 : graphismes Ultra : murs de pneus noirs et blancs à l'extérieur des virages, vols d'oiseaux qui traversent le ciel en battant des ailes.
+- Nouveau en v116 : la version web dessine la 3D avec la carte graphique (WebGL2) en pleine HD 1920×1080 au lieu du processeur en 960×540 ; si la carte graphique ou le navigateur ne le permettent pas, le jeu revient tout seul au rendu sur le processeur.
+- v115 : graphismes Ultra : murs de pneus noirs et blancs à l'extérieur des virages, vols d'oiseaux qui traversent le ciel en battant des ailes.
 - v114 : graphismes Ultra : voiture adverse plus détaillée (aileron arrière bleu et noir sur montants chromés, bande bleue et pastille sur les flancs, pots d'échappement chromés).
 - v113 : graphismes Ultra : chaîne de montagnes enneigées au loin, collines en relief éclairé, joints entre les pièces de la piste et traces de gomme à l'intérieur des virages.
 - v112 : graphismes Ultra animés : tribunes plus grandes (12 rangs) avec « ola » du public, drapeaux qui flottent sur les toits, mâts d'éclairage scintillants, écrans géants animés, deux montgolfières qui tournent autour du circuit ; piste éclairée par le soleil selon sa pente (virages relevés en relief), asphalte plus clair, décor plus dense.
@@ -49,7 +50,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v115: Ultra graphics: black and white tyre walls on the outside of bends, flocks of birds flapping across the sky.
+- New in v116: the web version draws the 3D with the graphics card (WebGL2) in full HD 1920×1080 instead of the CPU at 960×540; if the graphics card or the browser can't, the game falls back to the CPU by itself.
+- v115: Ultra graphics: black and white tyre walls on the outside of bends, flocks of birds flapping across the sky.
 - v114: Ultra graphics: more detailed opponent car (blue and black rear wing on chrome struts, blue stripe and roundel on the sides, chrome exhaust pipes).
 - v113: Ultra graphics: snowy mountain range in the distance, hills with lit relief, joints between track pieces and rubber marks on the inside of bends.
 - v112: animated Ultra graphics: bigger grandstands (12 rows) with a crowd wave, flags waving on the roofs, flickering floodlight towers, animated giant screens, two hot-air balloons circling the track; track lit by the sun according to its slope (banked bends stand out), lighter asphalt, denser scenery.
