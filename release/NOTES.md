@@ -1,7 +1,8 @@
-## Stunt Car Racer v114
+## Stunt Car Racer v115
 
 **Français**
-- Nouveau en v114 : graphismes Ultra : voiture adverse plus détaillée (aileron arrière bleu et noir sur montants chromés, bande bleue et pastille sur les flancs, pots d'échappement chromés).
+- Nouveau en v115 : graphismes Ultra : murs de pneus noirs et blancs à l'extérieur des virages, vols d'oiseaux qui traversent le ciel en battant des ailes.
+- v114 : graphismes Ultra : voiture adverse plus détaillée (aileron arrière bleu et noir sur montants chromés, bande bleue et pastille sur les flancs, pots d'échappement chromés).
 - v113 : graphismes Ultra : chaîne de montagnes enneigées au loin, collines en relief éclairé, joints entre les pièces de la piste et traces de gomme à l'intérieur des virages.
 - v112 : graphismes Ultra animés : tribunes plus grandes (12 rangs) avec « ola » du public, drapeaux qui flottent sur les toits, mâts d'éclairage scintillants, écrans géants animés, deux montgolfières qui tournent autour du circuit ; piste éclairée par le soleil selon sa pente (virages relevés en relief), asphalte plus clair, décor plus dense.
 - v111 : graphismes Ultra : panneaux de virage (fond bleu, chevrons blancs dans le sens du virage) à l'entrée de chaque virage, tribunes aux sièges colorés et bandes de couleur au dos et sur les flancs.
@@ -48,7 +49,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v114: Ultra graphics: more detailed opponent car (blue and black rear wing on chrome struts, blue stripe and roundel on the sides, chrome exhaust pipes).
+- New in v115: Ultra graphics: black and white tyre walls on the outside of bends, flocks of birds flapping across the sky.
+- v114: Ultra graphics: more detailed opponent car (blue and black rear wing on chrome struts, blue stripe and roundel on the sides, chrome exhaust pipes).
 - v113: Ultra graphics: snowy mountain range in the distance, hills with lit relief, joints between track pieces and rubber marks on the inside of bends.
 - v112: animated Ultra graphics: bigger grandstands (12 rows) with a crowd wave, flags waving on the roofs, flickering floodlight towers, animated giant screens, two hot-air balloons circling the track; track lit by the sun according to its slope (banked bends stand out), lighter asphalt, denser scenery.
 - v111: Ultra graphics: corner boards (blue background, white chevrons in the direction of the bend) at the entry of every bend, grandstands with coloured seats and colour bands on their back and sides.
