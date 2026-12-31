@@ -1,7 +1,8 @@
-## Stunt Car Racer v125
+## Stunt Car Racer v126
 
 **Français**
-- Nouveau en v125 : reflets d'objectif (mode Ultra, carte graphique) face au soleil et aux projecteurs ; sous la pluie, gouttes sur la visière qui déforment l'image derrière elles, glissent et laissent une traînée.
+- Nouveau en v126 : orage (mode Ultra, carte graphique) : éclairs dessinés dans le ciel et reflétés par la piste mouillée, double flash qui illumine toute la scène, tonnerre qui gronde quelques secondes après selon la distance, ciel plus sombre. Option « Météo (Ultra) » du menu F1 : sec, pluie ou orage.
+- v125 : reflets d'objectif (mode Ultra, carte graphique) face au soleil et aux projecteurs ; sous la pluie, gouttes sur la visière qui déforment l'image derrière elles, glissent et laissent une traînée.
 - v124 : halos volumétriques (mode Ultra, carte graphique) : la nuit, la lumière des projecteurs se diffuse dans l'air en halos calculés le long du regard, masqués par le décor, plus denses sous la pluie.
 - v123 : carrosserie vernie (mode Ultra, carte graphique) : les voitures reflètent le ciel et la ligne d'horizon selon l'angle de vue, éclat du soleil sur la peinture, éclats des projecteurs la nuit.
 - v122 : occlusion ambiante (mode Ultra, carte graphique) : les recoins, les gradins et le pied des objets s'assombrissent naturellement ; rayons de soleil volumétriques quand le soleil est dans le champ, masqués par le décor.
@@ -59,7 +60,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v125: lens flares (Ultra mode, graphics card) facing the sun and floodlights; in the rain, drops on the visor that distort the image behind them, slide down and leave a trail.
+- New in v126: thunderstorm (Ultra mode, graphics card): lightning bolts drawn in the sky and reflected by the wet track, double flash lighting the whole scene, thunder rumbling a few seconds later depending on distance, darker sky. "Weather (Ultra)" option in the F1 menu: dry, rain or storm.
+- v125: lens flares (Ultra mode, graphics card) facing the sun and floodlights; in the rain, drops on the visor that distort the image behind them, slide down and leave a trail.
 - v124: volumetric halos (Ultra mode, graphics card): at night, floodlight light scatters in the air as halos computed along the view ray, blocked by the scenery, denser in the rain.
 - v123: glossy paint (Ultra mode, graphics card): cars reflect the sky and the horizon line depending on the viewing angle, sun glint on the paint, floodlight glints at night.
 - v122: ambient occlusion (Ultra mode, graphics card): corners, grandstand steps and the base of objects darken naturally; volumetric sun rays when the sun is in view, blocked by the scenery.
