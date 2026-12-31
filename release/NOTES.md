@@ -1,7 +1,8 @@
-## Stunt Car Racer v119
+## Stunt Car Racer v120
 
 **Français**
-- Nouveau en v119 : cycle jour, crépuscule et nuit (mode Ultra, carte graphique, 8 minutes par journée) : le soleil se lève et se couche avec des ombres qui s'allongent, ciel et nuages dorés au crépuscule, ciel étoilé avec la lune la nuit ; les projecteurs des tribunes et les écrans géants restent allumés et éclairent la piste, phares de la voiture la nuit. Option « Heure (Ultra) » dans le menu F1 : cycle, jour, crépuscule ou nuit.
+- Nouveau en v120 : pluie (mode Ultra, carte graphique) : piste mouillée avec flaques et vrais reflets calculés à chaque image (tribunes, ciel, projecteurs la nuit), ciel couvert, brume grise, traînées de pluie. Option « Météo (Ultra) » dans le menu F1 : sec ou pluie.
+- v119 : cycle jour, crépuscule et nuit (mode Ultra, carte graphique, 8 minutes par journée) : le soleil se lève et se couche avec des ombres qui s'allongent, ciel et nuages dorés au crépuscule, ciel étoilé avec la lune la nuit ; les projecteurs des tribunes et les écrans géants restent allumés et éclairent la piste, phares de la voiture la nuit. Option « Heure (Ultra) » dans le menu F1 : cycle, jour, crépuscule ou nuit.
 - v118 : post-traitement sur la carte graphique (mode Ultra, Windows et web) : halo lumineux autour du soleil, des nuages et des surfaces claires, flou de mouvement calculé avec la profondeur de chaque pixel, couleurs plus vives et légère vignette.
 - v117 : ombres du soleil en temps réel calculées par la carte graphique (mode Ultra, Windows et web) : arbres, tribunes, poteaux, panneaux, voitures et piste projettent leur ombre, avec des bords adoucis (carte des ombres 4096×4096).
 - v116 : la version web dessine la 3D avec la carte graphique (WebGL2) en pleine HD 1920×1080 au lieu du processeur en 960×540 ; si la carte graphique ou le navigateur ne le permettent pas, le jeu revient tout seul au rendu sur le processeur.
@@ -53,7 +54,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v119: day, dusk and night cycle (Ultra mode, graphics card, 8 minutes per day): the sun rises and sets with lengthening shadows, golden sky and clouds at dusk, starry sky with the moon at night; grandstand floodlights and giant screens stay lit and light the track, car headlights at night. "Time of day (Ultra)" option in the F1 menu: cycle, day, dusk or night.
+- New in v120: rain (Ultra mode, graphics card): wet track with puddles and real reflections computed every frame (grandstands, sky, floodlights at night), overcast sky, grey haze, rain streaks. "Weather (Ultra)" option in the F1 menu: dry or rain.
+- v119: day, dusk and night cycle (Ultra mode, graphics card, 8 minutes per day): the sun rises and sets with lengthening shadows, golden sky and clouds at dusk, starry sky with the moon at night; grandstand floodlights and giant screens stay lit and light the track, car headlights at night. "Time of day (Ultra)" option in the F1 menu: cycle, day, dusk or night.
 - v118: post-processing on the graphics card (Ultra mode, Windows and web): glow around the sun, clouds and bright surfaces, per-pixel motion blur from depth, richer colours and a light vignette.
 - v117: real-time sun shadows computed by the graphics card (Ultra mode, Windows and web): trees, grandstands, poles, signs, cars and the track cast shadows with soft edges (4096×4096 shadow map).
 - v116: the web version draws the 3D with the graphics card (WebGL2) in full HD 1920×1080 instead of the CPU at 960×540; if the graphics card or the browser can't, the game falls back to the CPU by itself.
