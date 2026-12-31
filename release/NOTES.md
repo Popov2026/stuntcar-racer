@@ -1,7 +1,8 @@
-## Stunt Car Racer v129
+## Stunt Car Racer v130
 
 **Français**
-- Nouveau en v129 : feux d'artifice (mode Ultra, carte graphique) la nuit et au crépuscule par temps sec : fusées qui montent, bouquets colorés avec traînées et halos qui scintillent en retombant, et chaque explosion éclaire brièvement le circuit ; les lumières percent mieux la brume de nuit.
+- Nouveau en v130 : son des feux d'artifice (mode Ultra) : sifflement de la fusée, détonation retardée selon la distance, crépitement des étincelles ; étoiles filantes dans le ciel de nuit par temps sec.
+- v129 : feux d'artifice (mode Ultra, carte graphique) la nuit et au crépuscule par temps sec : fusées qui montent, bouquets colorés avec traînées et halos qui scintillent en retombant, et chaque explosion éclaire brièvement le circuit ; les lumières percent mieux la brume de nuit.
 - v128 : herbe en 3D (mode Ultra, carte graphique) : des milliers de touffes de brins autour de la piste, qui ondulent au vent et s'agitent davantage quand on roule vite ; elles prennent l'éclairage jour/nuit, les ombres et les projecteurs, et ne poussent jamais sur la route.
 - v127 : effets de caméra (mode Ultra, carte graphique) : flou de vitesse radial qui s'intensifie avec la vitesse (bords qui filent, centre net), air chaud qui tremble devant les échappements avec le turbo, couleurs brièvement dédoublées aux chocs et réceptions brutales.
 - v126 : orage (mode Ultra, carte graphique) : éclairs dessinés dans le ciel et reflétés par la piste mouillée, double flash qui illumine toute la scène, tonnerre qui gronde quelques secondes après selon la distance, ciel plus sombre. Option « Météo (Ultra) » du menu F1 : sec, pluie ou orage.
@@ -63,7 +64,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v129: fireworks (Ultra mode, graphics card) at night and dusk in dry weather: rising rockets, coloured bursts with trails and glows that sparkle as they fall, each explosion briefly lighting the track; lights now pierce the night fog better.
+- New in v130: fireworks sound (Ultra mode): rocket whistle, explosion delayed by distance, crackling sparks; shooting stars in the night sky in dry weather.
+- v129: fireworks (Ultra mode, graphics card) at night and dusk in dry weather: rising rockets, coloured bursts with trails and glows that sparkle as they fall, each explosion briefly lighting the track; lights now pierce the night fog better.
 - v128: 3D grass (Ultra mode, graphics card): thousands of blade tufts around the track, swaying in the wind and moving more when driving fast; they take day/night lighting, shadows and floodlights, and never grow on the road.
 - v127: camera effects (Ultra mode, graphics card): radial speed blur that grows with speed (edges streak, centre stays sharp), hot air shimmering in front of the exhausts while boosting, colours briefly split on crashes and hard landings.
 - v126: thunderstorm (Ultra mode, graphics card): lightning bolts drawn in the sky and reflected by the wet track, double flash lighting the whole scene, thunder rumbling a few seconds later depending on distance, darker sky. "Weather (Ultra)" option in the F1 menu: dry, rain or storm.
