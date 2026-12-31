@@ -1,7 +1,8 @@
-## Stunt Car Racer v123
+## Stunt Car Racer v124
 
 **Français**
-- Nouveau en v123 : carrosserie vernie (mode Ultra, carte graphique) : les voitures reflètent le ciel et la ligne d'horizon selon l'angle de vue, éclat du soleil sur la peinture, éclats des projecteurs la nuit.
+- Nouveau en v124 : halos volumétriques (mode Ultra, carte graphique) : la nuit, la lumière des projecteurs se diffuse dans l'air en halos calculés le long du regard, masqués par le décor, plus denses sous la pluie.
+- v123 : carrosserie vernie (mode Ultra, carte graphique) : les voitures reflètent le ciel et la ligne d'horizon selon l'angle de vue, éclat du soleil sur la peinture, éclats des projecteurs la nuit.
 - v122 : occlusion ambiante (mode Ultra, carte graphique) : les recoins, les gradins et le pied des objets s'assombrissent naturellement ; rayons de soleil volumétriques quand le soleil est dans le champ, masqués par le décor.
 - v121 : sous la pluie (mode Ultra), les roues des voitures soulèvent des gerbes d'eau qui grossissent avec la vitesse ; son de l'averse, gouttes qui tintent sur la carrosserie et chuintement des pneus sur la piste mouillée. Reflets de la piste un peu adoucis.
 - v120 : pluie (mode Ultra, carte graphique) : piste mouillée avec flaques et vrais reflets calculés à chaque image (tribunes, ciel, projecteurs la nuit), ciel couvert, brume grise, traînées de pluie. Option « Météo (Ultra) » dans le menu F1 : sec ou pluie.
@@ -57,7 +58,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v123: glossy paint (Ultra mode, graphics card): cars reflect the sky and the horizon line depending on the viewing angle, sun glint on the paint, floodlight glints at night.
+- New in v124: volumetric halos (Ultra mode, graphics card): at night, floodlight light scatters in the air as halos computed along the view ray, blocked by the scenery, denser in the rain.
+- v123: glossy paint (Ultra mode, graphics card): cars reflect the sky and the horizon line depending on the viewing angle, sun glint on the paint, floodlight glints at night.
 - v122: ambient occlusion (Ultra mode, graphics card): corners, grandstand steps and the base of objects darken naturally; volumetric sun rays when the sun is in view, blocked by the scenery.
 - v121: in the rain (Ultra mode), car wheels throw up water spray that grows with speed; sound of the downpour, drops tinkling on the bodywork and tyres hissing on the wet track. Track reflections slightly softened.
 - v120: rain (Ultra mode, graphics card): wet track with puddles and real reflections computed every frame (grandstands, sky, floodlights at night), overcast sky, grey haze, rain streaks. "Weather (Ultra)" option in the F1 menu: dry or rain.
