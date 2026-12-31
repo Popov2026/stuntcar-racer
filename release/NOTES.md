@@ -1,7 +1,8 @@
-## Stunt Car Racer v121
+## Stunt Car Racer v122
 
 **Français**
-- Nouveau en v121 : sous la pluie (mode Ultra), les roues des voitures soulèvent des gerbes d'eau qui grossissent avec la vitesse ; son de l'averse, gouttes qui tintent sur la carrosserie et chuintement des pneus sur la piste mouillée. Reflets de la piste un peu adoucis.
+- Nouveau en v122 : occlusion ambiante (mode Ultra, carte graphique) : les recoins, les gradins et le pied des objets s'assombrissent naturellement ; rayons de soleil volumétriques quand le soleil est dans le champ, masqués par le décor.
+- v121 : sous la pluie (mode Ultra), les roues des voitures soulèvent des gerbes d'eau qui grossissent avec la vitesse ; son de l'averse, gouttes qui tintent sur la carrosserie et chuintement des pneus sur la piste mouillée. Reflets de la piste un peu adoucis.
 - v120 : pluie (mode Ultra, carte graphique) : piste mouillée avec flaques et vrais reflets calculés à chaque image (tribunes, ciel, projecteurs la nuit), ciel couvert, brume grise, traînées de pluie. Option « Météo (Ultra) » dans le menu F1 : sec ou pluie.
 - v119 : cycle jour, crépuscule et nuit (mode Ultra, carte graphique, 8 minutes par journée) : le soleil se lève et se couche avec des ombres qui s'allongent, ciel et nuages dorés au crépuscule, ciel étoilé avec la lune la nuit ; les projecteurs des tribunes et les écrans géants restent allumés et éclairent la piste, phares de la voiture la nuit. Option « Heure (Ultra) » dans le menu F1 : cycle, jour, crépuscule ou nuit.
 - v118 : post-traitement sur la carte graphique (mode Ultra, Windows et web) : halo lumineux autour du soleil, des nuages et des surfaces claires, flou de mouvement calculé avec la profondeur de chaque pixel, couleurs plus vives et légère vignette.
@@ -55,7 +56,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v121: in the rain (Ultra mode), car wheels throw up water spray that grows with speed; sound of the downpour, drops tinkling on the bodywork and tyres hissing on the wet track. Track reflections slightly softened.
+- New in v122: ambient occlusion (Ultra mode, graphics card): corners, grandstand steps and the base of objects darken naturally; volumetric sun rays when the sun is in view, blocked by the scenery.
+- v121: in the rain (Ultra mode), car wheels throw up water spray that grows with speed; sound of the downpour, drops tinkling on the bodywork and tyres hissing on the wet track. Track reflections slightly softened.
 - v120: rain (Ultra mode, graphics card): wet track with puddles and real reflections computed every frame (grandstands, sky, floodlights at night), overcast sky, grey haze, rain streaks. "Weather (Ultra)" option in the F1 menu: dry or rain.
 - v119: day, dusk and night cycle (Ultra mode, graphics card, 8 minutes per day): the sun rises and sets with lengthening shadows, golden sky and clouds at dusk, starry sky with the moon at night; grandstand floodlights and giant screens stay lit and light the track, car headlights at night. "Time of day (Ultra)" option in the F1 menu: cycle, day, dusk or night.
 - v118: post-processing on the graphics card (Ultra mode, Windows and web): glow around the sun, clouds and bright surfaces, per-pixel motion blur from depth, richer colours and a light vignette.
