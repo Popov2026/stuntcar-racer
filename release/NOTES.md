@@ -1,7 +1,8 @@
-## Stunt Car Racer v138
+## Stunt Car Racer v139
 
 **Français**
-- Nouveau en v138 : volées d'oiseaux (mode Ultra) : par beau temps, des groupes d'oiseaux tournent au-dessus du circuit ; chacun bat des ailes puis plane, la nuée se déforme en vol ; ils disparaissent sous la pluie, l'orage et la nuit.
+- Nouveau en v139 : arc-en-ciel sous la pluie (mode Ultra) : arc principal à l'opposé du soleil (rouge à l'extérieur, violet à l'intérieur), second arc plus pâle aux couleurs inversées, ciel plus clair sous l'arc ; il se reflète dans la route mouillée ; absent pendant l'orage et la nuit.
+- v138 : volées d'oiseaux (mode Ultra) : par beau temps, des groupes d'oiseaux tournent au-dessus du circuit ; chacun bat des ailes puis plane, la nuée se déforme en vol ; ils disparaissent sous la pluie, l'orage et la nuit.
 - v137 : ombres des nuages (mode Ultra) : les nuages volumétriques projettent leur ombre au sol dans la direction du soleil ; de grandes taches sombres défilent lentement sur la piste, l'herbe et le décor, exactement sous les nuages du ciel.
 - v136 : mirage de chaleur (mode Ultra) : par temps sec et ensoleillé, le bitume au loin reflète le ciel, les panneaux et les barrières comme une flaque qui ondule, et le reflet s'efface à l'approche ; absent sous la pluie, le brouillard, l'orage et la nuit.
 - v135 : nuages volumétriques (mode Ultra) : de vrais volumes calculés par la carte graphique (marche de rayons dans un bruit 3D) avec relief, dessous gris, sommets éclairés, bords lumineux face au soleil, tons dorés au crépuscule, ciel couvert sous la pluie ; ils dérivent lentement avec le vent.
@@ -72,7 +73,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v138: flocks of birds (Ultra mode): in fine weather, groups of birds circle above the track; each one flaps then glides, and the flock changes shape as it flies; they disappear in rain, storms and at night.
+- New in v139: rainbow in the rain (Ultra mode): main bow opposite the sun (red outside, violet inside), a paler secondary bow with reversed colours, brighter sky inside the bow; it reflects on the wet road; absent during storms and at night.
+- v138: flocks of birds (Ultra mode): in fine weather, groups of birds circle above the track; each one flaps then glides, and the flock changes shape as it flies; they disappear in rain, storms and at night.
 - v137: cloud shadows (Ultra mode): the volumetric clouds cast their shadows on the ground along the sun direction; large dark patches slowly sweep across the track, grass and scenery, right under the clouds in the sky.
 - v136: heat mirage (Ultra mode): in dry sunny weather, the distant tarmac reflects the sky, signs and barriers like a shimmering puddle that fades as you get closer; absent in rain, fog, storms and at night.
 - v135: volumetric clouds (Ultra mode): real volumes computed by the graphics card (ray marching through 3D noise) with depth, grey undersides, sunlit tops, glowing edges towards the sun, golden tones at dusk, overcast sky in the rain; they slowly drift with the wind.
