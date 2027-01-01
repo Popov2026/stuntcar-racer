@@ -1,7 +1,8 @@
-## Stunt Car Racer v133
+## Stunt Car Racer v134
 
 **Français**
-- Nouveau en v133 : herbe refaite (mode Ultra) : brins fins et nombreux, apparition en fondu sans bord visible, plus d'herbe sous les rampes ni à travers les tribunes et panneaux. Nouvelle météo « brouillard » : nappe de brume au ras du sol qui s'éclaircit en hauteur et dérive, halos des projecteurs la nuit.
+- Nouveau en v134 : herbe entièrement calculée par la carte graphique (mode Ultra) : environ 300 000 brins courbés et effilés dessinés en un seul appel (instanciation), vent, courbure, couleur (pied sombre, pointe claire translucide à contre-jour), ombres et éclairage de nuit dans les shaders ; hauteur réaliste, couchée sous la voiture, jamais sur la route ni dans le décor.
+- v133 : herbe refaite (mode Ultra) : brins fins et nombreux, apparition en fondu sans bord visible, plus d'herbe sous les rampes ni à travers les tribunes et panneaux. Nouvelle météo « brouillard » : nappe de brume au ras du sol qui s'éclaircit en hauteur et dérive, halos des projecteurs la nuit.
 - v132 : poussière et fumée (mode Ultra, carte graphique, temps sec) : nuage de poussière beige soulevé par les roues hors de la piste et bouffée à la réception sur l'herbe ; fumée blanche des pneus qui dérapent sur la route.
 - v131 : traces de pneus (mode Ultra, carte graphique) : les roues arrière laissent des marques sombres sur la piste quand la voiture dérape ou retombe brutalement, qui s'effacent en 40 secondes ; sous la pluie, traces plus claires d'eau chassée.
 - v130 : son des feux d'artifice (mode Ultra) : sifflement de la fusée, détonation retardée selon la distance, crépitement des étincelles ; étoiles filantes dans le ciel de nuit par temps sec.
@@ -67,7 +68,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v133: grass redone (Ultra mode): thin, numerous blades, fading in with no visible edge, no more grass under ramps or through stands and signs. New "fog" weather: ground-hugging mist that thins with height and drifts, floodlight halos at night.
+- New in v134: grass fully computed by the graphics card (Ultra mode): about 300,000 curved, tapered blades drawn in a single call (instancing), wind, bending, colour (dark root, light tip glowing when backlit), shadows and night lighting in the shaders; realistic height, flattened under the car, never on the road or in the scenery.
+- v133: grass redone (Ultra mode): thin, numerous blades, fading in with no visible edge, no more grass under ramps or through stands and signs. New "fog" weather: ground-hugging mist that thins with height and drifts, floodlight halos at night.
 - v132: dust and smoke (Ultra mode, graphics card, dry weather): beige dust cloud kicked up by the wheels off the track and a puff when landing on grass; white smoke from tyres sliding on the road.
 - v131: tyre marks (Ultra mode, graphics card): the rear wheels leave dark marks on the track when the car slides or lands hard, fading over 40 seconds; in the rain, lighter marks of displaced water.
 - v130: fireworks sound (Ultra mode): rocket whistle, explosion delayed by distance, crackling sparks; shooting stars in the night sky in dry weather.
