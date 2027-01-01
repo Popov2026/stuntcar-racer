@@ -1,7 +1,8 @@
-## Stunt Car Racer v141
+## Stunt Car Racer v142
 
 **Français**
-- Nouveau en v141 : nouvelle météo « neige » (mode Ultra, menu Météo ou meteo=neige dans l'ini) : flocons sur plusieurs plans qui tombent en tourbillonnant (plus vite en roulant), sol, collines et décor enneigés, piste tassée avec des traces sombres, herbe givrée à moitié enfouie, ciel blanc laiteux, lumière diffuse, gerbes de poudreuse en dérapage ; la nuit, les projecteurs éclairent la neige.
+- Nouveau en v142 : neige sur la visière (mode Ultra, météo neige) : le givre gagne les bords de la vitre en cristaux qui brouillent la vue, des flocons s'y posent en étoiles à six branches puis fondent en gouttelettes ; vent de neige en rafales, plus fort et plus aigu avec la vitesse.
+- v141 : nouvelle météo « neige » (mode Ultra, menu Météo ou meteo=neige dans l'ini) : flocons sur plusieurs plans qui tombent en tourbillonnant (plus vite en roulant), sol, collines et décor enneigés, piste tassée avec des traces sombres, herbe givrée à moitié enfouie, ciel blanc laiteux, lumière diffuse, gerbes de poudreuse en dérapage ; la nuit, les projecteurs éclairent la neige.
 - v140 : Voie lactée (mode Ultra) : la nuit par temps clair, une bande laiteuse traverse le ciel avec des nuages d'étoiles, des bandes de poussière sombres et un cœur plus chaud ; les étoiles scintillent.
 - v139 : arc-en-ciel sous la pluie (mode Ultra) : arc principal à l'opposé du soleil (rouge à l'extérieur, violet à l'intérieur), second arc plus pâle aux couleurs inversées, ciel plus clair sous l'arc ; il se reflète dans la route mouillée ; absent pendant l'orage et la nuit.
 - v138 : volées d'oiseaux (mode Ultra) : par beau temps, des groupes d'oiseaux tournent au-dessus du circuit ; chacun bat des ailes puis plane, la nuée se déforme en vol ; ils disparaissent sous la pluie, l'orage et la nuit.
@@ -75,7 +76,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v141: new "snow" weather (Ultra mode, Weather menu or meteo=snow in the ini): snowflakes on several layers swirling down (faster as you drive), snow-covered ground, hills and scenery, packed track with dark tyre lanes, frosted half-buried grass, milky white sky, soft diffuse light, powder sprays when sliding; at night the floodlights light up the snow.
+- New in v142: snow on the visor (Ultra mode, snow weather): frost creeps along the window edges in crystals that blur the view, snowflakes land as six-pointed stars then melt into droplets; gusting snow wind, louder and higher-pitched with speed.
+- v141: new "snow" weather (Ultra mode, Weather menu or meteo=snow in the ini): snowflakes on several layers swirling down (faster as you drive), snow-covered ground, hills and scenery, packed track with dark tyre lanes, frosted half-buried grass, milky white sky, soft diffuse light, powder sprays when sliding; at night the floodlights light up the snow.
 - v140: Milky Way (Ultra mode): on clear nights, a milky band crosses the sky with star clouds, dark dust lanes and a warmer core; the stars twinkle.
 - v139: rainbow in the rain (Ultra mode): main bow opposite the sun (red outside, violet inside), a paler secondary bow with reversed colours, brighter sky inside the bow; it reflects on the wet road; absent during storms and at night.
 - v138: flocks of birds (Ultra mode): in fine weather, groups of birds circle above the track; each one flaps then glides, and the flock changes shape as it flies; they disappear in rain, storms and at night.
