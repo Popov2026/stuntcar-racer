@@ -1,7 +1,8 @@
-## Stunt Car Racer v132
+## Stunt Car Racer v133
 
 **Français**
-- Nouveau en v132 : poussière et fumée (mode Ultra, carte graphique, temps sec) : nuage de poussière beige soulevé par les roues hors de la piste et bouffée à la réception sur l'herbe ; fumée blanche des pneus qui dérapent sur la route.
+- Nouveau en v133 : herbe refaite (mode Ultra) : brins fins et nombreux, apparition en fondu sans bord visible, plus d'herbe sous les rampes ni à travers les tribunes et panneaux. Nouvelle météo « brouillard » : nappe de brume au ras du sol qui s'éclaircit en hauteur et dérive, halos des projecteurs la nuit.
+- v132 : poussière et fumée (mode Ultra, carte graphique, temps sec) : nuage de poussière beige soulevé par les roues hors de la piste et bouffée à la réception sur l'herbe ; fumée blanche des pneus qui dérapent sur la route.
 - v131 : traces de pneus (mode Ultra, carte graphique) : les roues arrière laissent des marques sombres sur la piste quand la voiture dérape ou retombe brutalement, qui s'effacent en 40 secondes ; sous la pluie, traces plus claires d'eau chassée.
 - v130 : son des feux d'artifice (mode Ultra) : sifflement de la fusée, détonation retardée selon la distance, crépitement des étincelles ; étoiles filantes dans le ciel de nuit par temps sec.
 - v129 : feux d'artifice (mode Ultra, carte graphique) la nuit et au crépuscule par temps sec : fusées qui montent, bouquets colorés avec traînées et halos qui scintillent en retombant, et chaque explosion éclaire brièvement le circuit ; les lumières percent mieux la brume de nuit.
@@ -66,7 +67,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v132: dust and smoke (Ultra mode, graphics card, dry weather): beige dust cloud kicked up by the wheels off the track and a puff when landing on grass; white smoke from tyres sliding on the road.
+- New in v133: grass redone (Ultra mode): thin, numerous blades, fading in with no visible edge, no more grass under ramps or through stands and signs. New "fog" weather: ground-hugging mist that thins with height and drifts, floodlight halos at night.
+- v132: dust and smoke (Ultra mode, graphics card, dry weather): beige dust cloud kicked up by the wheels off the track and a puff when landing on grass; white smoke from tyres sliding on the road.
 - v131: tyre marks (Ultra mode, graphics card): the rear wheels leave dark marks on the track when the car slides or lands hard, fading over 40 seconds; in the rain, lighter marks of displaced water.
 - v130: fireworks sound (Ultra mode): rocket whistle, explosion delayed by distance, crackling sparks; shooting stars in the night sky in dry weather.
 - v129: fireworks (Ultra mode, graphics card) at night and dusk in dry weather: rising rockets, coloured bursts with trails and glows that sparkle as they fall, each explosion briefly lighting the track; lights now pierce the night fog better.
