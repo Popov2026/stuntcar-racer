@@ -1,7 +1,8 @@
-## Stunt Car Racer v143
+## Stunt Car Racer v144
 
 **Français**
-- Nouveau en v143 : traces de pneus dans la neige (mode Ultra, météo neige) : les roues creusent en permanence deux sillons gris-bleu bordés de bourrelets de neige, qui s'effacent en 40 s ; fine poudre soulevée par les roues ; l'herbe ne perce plus la neige que par touffes éparses.
+- Nouveau en v144 : faisceaux des phares (mode Ultra) : la nuit, sous la neige, la pluie ou dans le brouillard, les phares découpent leur lumière dans l'air humide et les flocons s'illuminent en traversant le faisceau.
+- v143 : traces de pneus dans la neige (mode Ultra, météo neige) : les roues creusent en permanence deux sillons gris-bleu bordés de bourrelets de neige, qui s'effacent en 40 s ; fine poudre soulevée par les roues ; l'herbe ne perce plus la neige que par touffes éparses.
 - v142 : neige sur la visière (mode Ultra, météo neige) : le givre gagne les bords de la vitre en cristaux qui brouillent la vue, des flocons s'y posent en étoiles à six branches puis fondent en gouttelettes ; vent de neige en rafales, plus fort et plus aigu avec la vitesse.
 - v141 : nouvelle météo « neige » (mode Ultra, menu Météo ou meteo=neige dans l'ini) : flocons sur plusieurs plans qui tombent en tourbillonnant (plus vite en roulant), sol, collines et décor enneigés, piste tassée avec des traces sombres, herbe givrée à moitié enfouie, ciel blanc laiteux, lumière diffuse, gerbes de poudreuse en dérapage ; la nuit, les projecteurs éclairent la neige.
 - v140 : Voie lactée (mode Ultra) : la nuit par temps clair, une bande laiteuse traverse le ciel avec des nuages d'étoiles, des bandes de poussière sombres et un cœur plus chaud ; les étoiles scintillent.
@@ -77,7 +78,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v143: tyre tracks in the snow (Ultra mode, snow weather): the wheels constantly carve two grey-blue grooves edged with snow berms, fading over 40 s; fine powder thrown up by the wheels; grass now only pokes through the snow in scattered tufts.
+- New in v144: headlight beams (Ultra mode): at night in snow, rain or fog, the headlights carve their light through the damp air and snowflakes light up as they cross the beam.
+- v143: tyre tracks in the snow (Ultra mode, snow weather): the wheels constantly carve two grey-blue grooves edged with snow berms, fading over 40 s; fine powder thrown up by the wheels; grass now only pokes through the snow in scattered tufts.
 - v142: snow on the visor (Ultra mode, snow weather): frost creeps along the window edges in crystals that blur the view, snowflakes land as six-pointed stars then melt into droplets; gusting snow wind, louder and higher-pitched with speed.
 - v141: new "snow" weather (Ultra mode, Weather menu or meteo=snow in the ini): snowflakes on several layers swirling down (faster as you drive), snow-covered ground, hills and scenery, packed track with dark tyre lanes, frosted half-buried grass, milky white sky, soft diffuse light, powder sprays when sliding; at night the floodlights light up the snow.
 - v140: Milky Way (Ultra mode): on clear nights, a milky band crosses the sky with star clouds, dark dust lanes and a warmer core; the stars twinkle.
