@@ -1,7 +1,8 @@
-## Stunt Car Racer v150
+## Stunt Car Racer v151
 
 **Français**
-- Nouveau en v150 : bâtiments d'accueil à deux étages au bout des tribunes en mode Ultra (façade vitrée, porte, auvent, enseigne, climatiseurs sur le toit, fenêtres allumées la nuit) ; projecteurs sous le toit des tribunes qui éclairent la piste la nuit.
+- Nouveau en v151 : collines détaillées en mode Ultra : silhouette quatre fois plus fine avec relief fractal, dégradé de brume du pied à la crête, champs en patchwork séparés par des haies, forêts dentelées sur les crêtes.
+- v150 : bâtiments d'accueil à deux étages au bout des tribunes en mode Ultra (façade vitrée, porte, auvent, enseigne, climatiseurs sur le toit, fenêtres allumées la nuit) ; projecteurs sous le toit des tribunes qui éclairent la piste la nuit.
 - v149 : tribunes détaillées en mode Ultra : escaliers qui traversent les gradins (demi-marches, main courante), charpente métallique sous le toit, balustrade devant le premier rang, piliers et bande vitrée au dos.
 - v148 : arbres détaillés en mode Ultra : feuillus avec tronc effilé, branches et houppier en touffes éclairées par le dessus ; sapins à sept étages de branches dentelées ; chaque arbre a sa propre forme.
 - v147 : ombres douces à pénombre variable (PCSS) : nettes au contact des objets, floues en s'éloignant, comme au vrai soleil ; filtrage anisotrope 16x et trilinéaire sur la route et les murs.
@@ -84,7 +85,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v150: two-storey hospitality buildings at the end of the grandstands in Ultra mode (glazed front, door, canopy, sign band, rooftop AC units, windows lit at night); floodlights under the grandstand roofs light the track at night.
+- New in v151: detailed hills in Ultra mode: a four times finer skyline with fractal relief, haze gradient from foot to crest, patchwork fields separated by hedges, jagged forests along the ridges.
+- v150: two-storey hospitality buildings at the end of the grandstands in Ultra mode (glazed front, door, canopy, sign band, rooftop AC units, windows lit at night); floodlights under the grandstand roofs light the track at night.
 - v149: detailed grandstands in Ultra mode: aisles with half-steps and handrails running through the seating, steel roof framework, front-row railing, pillars and a glazed strip at the back.
 - v148: detailed trees in Ultra mode: broadleaf trees with a tapered trunk, branches and a clumped crown lit from above; firs with seven tiers of jagged branches; every tree has its own shape.
 - v147: contact-hardening soft shadows (PCSS): sharp where objects touch the ground, softer further away, like real sunlight; 16x anisotropic and trilinear filtering on the road and walls.
