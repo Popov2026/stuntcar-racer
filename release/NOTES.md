@@ -1,7 +1,8 @@
-## Stunt Car Racer v147
+## Stunt Car Racer v148
 
 **Français**
-- Nouveau en v147 : ombres douces à pénombre variable (PCSS) : nettes au contact des objets, floues en s'éloignant, comme au vrai soleil ; filtrage anisotrope 16x et trilinéaire sur la route et les murs.
+- Nouveau en v148 : arbres détaillés en mode Ultra : feuillus avec tronc effilé, branches et houppier en touffes éclairées par le dessus ; sapins à sept étages de branches dentelées ; chaque arbre a sa propre forme.
+- v147 : ombres douces à pénombre variable (PCSS) : nettes au contact des objets, floues en s'éloignant, comme au vrai soleil ; filtrage anisotrope 16x et trilinéaire sur la route et les murs.
 - v146 : anticrénelage matériel MSAA (8 échantillons par pixel sur PC, 4 dans le navigateur) : bords nets, plus d'escaliers sur les toits, poteaux et barrières, herbe qui ne scintille plus.
 - v145 : gerbes de pluie (mode Ultra, pluie et orage) : devant la voiture, chaque goutte qui frappe la piste rebondit en une petite couronne de fines gouttelettes.
 - v144 : faisceaux des phares (mode Ultra) : la nuit, sous la neige, la pluie ou dans le brouillard, les phares découpent leur lumière dans l'air humide et les flocons s'illuminent en traversant le faisceau.
@@ -81,7 +82,8 @@
 - Jeu et serveur relais en v87 : mettre les deux à jour.
 
 **English**
-- New in v147: contact-hardening soft shadows (PCSS): sharp where objects touch the ground, softer further away, like real sunlight; 16x anisotropic and trilinear filtering on the road and walls.
+- New in v148: detailed trees in Ultra mode: broadleaf trees with a tapered trunk, branches and a clumped crown lit from above; firs with seven tiers of jagged branches; every tree has its own shape.
+- v147: contact-hardening soft shadows (PCSS): sharp where objects touch the ground, softer further away, like real sunlight; 16x anisotropic and trilinear filtering on the road and walls.
 - v146: hardware MSAA anti-aliasing (8 samples per pixel on PC, 4 in the browser): clean edges, no more stair-steps on roofs, poles and fences, no more grass shimmer.
 - v145: rain splashes (Ultra mode, rain and storm): in front of the car, every raindrop hitting the track bounces into a small crown of fine droplets.
 - v144: headlight beams (Ultra mode): at night in snow, rain or fog, the headlights carve their light through the damp air and snowflakes light up as they cross the beam.
